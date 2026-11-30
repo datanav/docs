@@ -178,9 +178,9 @@ by using the :doc:`Sesam Client <hub/sesam-client>`.
    * - Compute
      - Pr environment
    * - Fixed price Developer - 1 Engine < 20 GB Data
-     - NOK 952.29
+     - NOK 1,019.81
    * - Fixed price Developer Pro - 2 Engines < 20 GB Data
-     - NOK 4,063.09
+     - NOK 4,351.18
 
 .. _pricing-production-2027-07:
 
@@ -196,11 +196,11 @@ A production or test environment comes with automated backup [#]_ and support fo
    * - Compute 
      - Pr environment
    * - Single compute - 4 Engines < 350 GB Data
-     - NOK 16,506.29
+     - NOK 17,676.66
    * - Flexi compute [#]_ - Minimum 8 Engines
-     - NOK 33,012.58
+     - NOK 35,353.33
    * - Multi compute [#]_ - 16 Engines < 1 TB Data
-     - NOK 53,328.02
+     - NOK 57,109.23
 
 .. list-table::
    :widths: 70 30
@@ -209,9 +209,9 @@ A production or test environment comes with automated backup [#]_ and support fo
    * - Data [#]_
      - Pr GB
    * - Storage
-     - NOK 279.34
+     - NOK 299.15
    * - VPN
-     - NOK 38.09
+     - NOK 40.79
 
 .. list-table::
    :widths: 70 30
@@ -220,14 +220,14 @@ A production or test environment comes with automated backup [#]_ and support fo
    * - SLA - Response time [#]_
      - Pr GB
    * - Standard - 8h
-     - NOK 279.34
+     - NOK 299.15
    * - Enterprise - 1h
-     - NOK 533.28
+     - NOK 571.09
    * - Premium 0,5h x 24/7 [#]_
-     - NOK 1,587.15
+     - NOK 1,699.69
 
 .. [#] Geo-replicated backup is included in cloud environments.
-.. [#] Flexi subscriptions compute can be increased or decreased in 4 compute increments at NOK 16,506.29 pr increment. Minimum 8 compute. 
+.. [#] Flexi subscriptions compute can be increased or decreased in 4 compute increments at NOK 17,676.66 pr increment. Minimum 8 compute. 
 .. [#] If data storage is more than 1TB you will be billed with an additional Multi compute for every TB above 1TB. As an example, if you have 4,5TB of data you will be billed with 5 quantities of Multi computes.
 .. [#] 1-year fixed price option available. 50% data price reduction for the fixed data amount, with 100% price increase for data exceeding the fixed data amount. Number of computes is determined by the maximum of fixed data amount and actual data amount.
 .. [#] SLA is billed for minimum 50GB data and a maximum of 300GB.
